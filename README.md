@@ -4,7 +4,9 @@
 
 Popular TV shows on the Apple TV, with a page for each show. Written in SwiftUI for tvOS.
 
-<!-- shots -->
+| Popular shows | A show |
+| :---: | :---: |
+| <img src="docs/screenshots/shows.png" width="220" alt="Popular shows"> | <img src="docs/screenshots/show.png" width="220" alt="A show"> |
 
 The screenshots show live data.
 
